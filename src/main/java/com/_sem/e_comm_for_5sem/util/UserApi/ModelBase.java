@@ -1,0 +1,12 @@
+package com._sem.e_comm_for_5sem.util.UserApi;
+
+import org.apache.commons.lang3.builder.ReflectionToStringBuilder;
+
+import java.io.Serializable;
+
+public class ModelBase implements Serializable {
+    @Override
+    public String toString() {
+        return ReflectionToStringBuilder.toString(this);
+    }
+}

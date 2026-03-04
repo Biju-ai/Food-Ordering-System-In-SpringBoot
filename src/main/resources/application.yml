@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: e-comm-for-5sem
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/e_commers_for5sem
+    username: root
+    password: 7766
+
+    stripe:
+      secretKey: sk_test_51RxLtkKHQWzoCIZrPfWZaaxCmcejkRUOyPasAVXlRyxJSQ4yyS16NKUbvDWlvP2ZiRVdUZKRV9GXL6bprBpU8txB00pVkjFoxw
+
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  # Uncomment the following lines if you want to enable Liquibase
+  # liquibase:
+  #   change-log: classpath:change_log/change_log_master.yaml
+
+  web:
+    resources:
+      static-locations: file:C:\project-in-spring\e-comm-for-5sem\uploads
